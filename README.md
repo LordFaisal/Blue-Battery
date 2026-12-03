@@ -30,7 +30,7 @@ Linux: [`.deb` package](https://github.com/LordFaisal/Blue-Battery/releases/late
 |---|---|---|
 | Program size | about 330 KB, a single file | about 90 KB, uses system libraries |
 | Memory when idle | about 3 MB committed, about 1 MB private working set | about 11 MB resident, 1.4 MB of it private dirty |
-| Idle CPU | floating: 16 ms over 140 s; taskbar: 30–60 ms per minute | none measured over 20 s |
+| Idle CPU | floating: 16 ms over 140 s; taskbar: 30–75 ms per minute | none measured over 20 s |
 
 Measured on one PC; your numbers may differ a little. Using the settings panel or hovering the widget costs a
 bit more while you do it. There are no busy loops: the app wakes on timers and Bluetooth events.
