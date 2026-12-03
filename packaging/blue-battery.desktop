@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Blue Battery
+Comment=Battery levels of connected Bluetooth devices
+Exec=blue-battery
+Icon=bluetooth
+Categories=Utility;
+Terminal=false
